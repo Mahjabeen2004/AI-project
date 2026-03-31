@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Route AI</title>
+    <style>
+        #map {
+            height: 400px;
+            width: 100%;
+        }
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+        input, button {
+            padding: 10px;
+            margin: 5px;
+        }
+        #ai-output {
+            margin-top: 20px;
+            background: #f2f2f2;
+            padding: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Smart Route AI</h2>
+
+<input type="text" id="start" placeholder="Enter start location">
+<input type="text" id="end" placeholder="Enter destination">
+<button onclick="findRoute()">Find Route</button>
+
+<div id="map"></div>
+
+<h3>AI Recommendation:</h3>
+<div id="ai-output">Waiting for AI response...</div>
+
+<!-- JS file -->
+<script src="script.js"></script>
+
+<!-- Google Maps API -->
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVMWa0zx1010Kk24ealeY7CeYy3EDZD-U&callback=initMap" async defer></script>
+
+</body>
+</html>
